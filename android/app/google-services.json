@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "317003047703",
+    "project_id": "accountingapp-cef9c",
+    "storage_bucket": "accountingapp-cef9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317003047703:android:c37a36cf32bfd9d9da8d52",
+        "android_client_info": {
+          "package_name": "com.example.accounting_guide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGXFXpt96aVsNMJS7ZrjDVXE6e_OTL96g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
